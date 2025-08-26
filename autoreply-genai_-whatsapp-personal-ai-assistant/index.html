@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoReply-GenAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#007BFF', // A nice blue
+              secondary: '#6C757D', // Muted gray
+              light: '#F8F9FA',   // Light background
+              dark: '#343A40',    // Dark text/elements
+              success: '#28A745', // Green for success/sent
+              info: '#17A2B8',    // Info blue
+              danger: '#DC3545',   // Red for warnings/urgent
+              waGreen: '#25D366', // WhatsApp-like green
+              waBlue: '#34B7F1',  // WhatsApp-like blue for chat bubbles
+            },
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "react": "https://esm.sh/react@^19.1.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.6.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-light font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
+    

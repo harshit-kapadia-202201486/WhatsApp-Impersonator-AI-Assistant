@@ -1,0 +1,5 @@
+{
+  "name": "AutoReply-GenAI: WhatsApp Personal AI Assistant",
+  "description": "A React-based web application that simulates an AI assistant for WhatsApp, allowing users to upload chat histories, define a writing style, and generate auto-replies using the Gemini API.",
+  "requestFramePermissions": []
+}
